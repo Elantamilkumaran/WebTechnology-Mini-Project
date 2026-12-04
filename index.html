@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Coimbatore Bazaar – Shop local, enquire on WhatsApp</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <a class="logo" href="#">Coimbatore Bazaar</a>
+    <nav>
+      <a href="#products">Browse</a>
+      <a href="#sell">Sell your products</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Shops from Gandhipuram to Saibaba Colony, in one place.</h1>
+    <p>Find what you need nearby, then message the shop directly on WhatsApp.</p>
+    <div class="filters">
+      <input id="search" type="search" placeholder="Search products or shops" aria-label="Search products or shops">
+      <select id="category" aria-label="Category"></select>
+      <select id="area" aria-label="Area"></select>
+    </div>
+  </section>
+
+  <main>
+    <section id="products">
+      <p id="count" class="count"></p>
+      <div id="grid" class="grid"></div>
+    </section>
+
+    <section id="sell" class="sell">
+      <h2>Sell your products</h2>
+      <p>Add an item and customers can message you straight away. Items are saved in this browser.</p>
+      <form id="form">
+        <label>Shop name <input name="shop" required></label>
+        <label>WhatsApp number <input name="phone" required inputmode="numeric" pattern="[0-9]{10}" placeholder="10 digits, e.g. 9876543210"></label>
+        <label>Product name <input name="name" required></label>
+        <label>Price (₹) <input name="price" type="number" min="1" required></label>
+        <label>Category <select name="category" id="formCategory" required></select></label>
+        <label>Area <select name="area" id="formArea" required></select></label>
+        <label class="wide">Image link (optional) <input name="image" type="url" placeholder="https://..."></label>
+        <button type="submit">Add product</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>Made for a web technology project. Coimbatore, Tamil Nadu.</footer>
+  <script src="script.js"></script>
+</body>
+</html>
